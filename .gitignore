@@ -1,5 +1,8 @@
 .DS_Store
 .idea/
 PPE/
+TENERIFE/
 src/__pycache__/
 tests/__pycache__/
+credentials.json
+token_*.json
